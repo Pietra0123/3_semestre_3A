@@ -1,0 +1,35 @@
+{
+    "simples": "Olá mundo",
+
+    "aluno":{
+        "nome": "Pietra",
+        "idade": 18,
+        "curso": "DS"
+    },
+    "listaAlunos":[
+        {"nome": "Pietra", "idade": 18, "curso":"DS"},
+        {"nome": "Lara", "idade": 16, "curso":"DS"},
+        {"nome": "Maria Luiza", "idade": 17, "curso":"DS"}
+    ],
+    "objetoDentroObjeto":{
+        "nome": "Theo",
+        "curso": {
+        "nome": "Desenvolvimento de sistemas",
+        "periodo": "Integral"
+        }
+    },
+    "listaObjetosDentroObjeto": {
+        "turma": "3º DS A",
+        "alunos":[
+            {"nome":"Piera", "idade": 18},
+            {"nome":"Maria Luiza", "idade": 17},
+            {"nome":"Pablo", "idade": 18},
+            {"nome":"Theo", "idade": 17},
+            {"nome":"Lara", "idade": 18}
+        ],
+        "professores": [
+            {"nome": "EdCarlos", "Unidade Curricular": "Matematica"},
+            {"nome": "Douglas", "Unidade Curricular": "Front-end"}
+        ]
+    }
+}
